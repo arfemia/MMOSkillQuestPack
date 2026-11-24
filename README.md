@@ -1,7 +1,7 @@
 # MMOSkillQuestPack
 
-Zone questlines for [MMO Skill Tree](https://mmo-skill-tree-docs.ziggfreed.com/) (1.6.1+) and
-its ZiggfreedCommon library (2.1.0+).
+Zone questlines for [MMO Skill Tree](https://mmo-skill-tree-docs.ziggfreed.com/) (2.0.0+) and
+its ZiggfreedCommon library (3.0.0+).
 
 Two campaign arcs handed out by quest-giver NPCs, and a world boss:
 
@@ -22,7 +22,7 @@ Plus branching NPC dialogue, campaign achievements, and zone-scoped hunter chain
 ## Install
 
 Drop `MMOSkillQuestPack-<version>.zip` into your server `Mods/` folder next to
-`MMOSkillTree-1.6.1+.jar` and `ZiggfreedCommon-2.1.0+.jar`. Build from source with
+`MMOSkillTree-2.0.0+.jar` and `ZiggfreedCommon-3.0.0+.jar`. Build from source with
 `.\build.ps1`.
 
 ## Placing the Brood Queen
