@@ -39,10 +39,11 @@
   "Rewards": {
     "Claim": [
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "ACROBATICS",
-          "Amount": "1000"
+          "Track": "Acrobatics",
+          "Price": "Quest_Finale",
+          "Level": 15
         }
       }
     ]

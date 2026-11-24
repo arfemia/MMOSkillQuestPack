@@ -38,17 +38,19 @@
   "Rewards": {
     "Claim": [
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "DEFENSE",
-          "Amount": "600"
+          "Track": "Defense",
+          "Price": "Quest",
+          "Level": 10
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "HARVESTING",
-          "Amount": "600"
+          "Track": "Harvesting",
+          "Price": "Quest",
+          "Level": 10
         }
       }
     ]

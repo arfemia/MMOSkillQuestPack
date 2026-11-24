@@ -13,7 +13,9 @@
     "",
     "The lootable reward rolls this pack's own dedicated daily table (Mmo_Kweebec_Daily_Amateur), so",
     "retuning that table retunes this payout without touching the minigame's own chase rewards; the",
-    "flat Defense experience beside it is authored here."
+    "Defense experience beside it is authored here: the Daily row of the XP price table (10 minutes",
+    "of play) at the player's own Defense level, held at MaxLevel so the easiest preset stops paying",
+    "more past it. Retune the minutes on the XP Prices screen of /zigadmin."
   ],
   "Text": {
     "TitleKey": "quest.wilds_amateur_night.title",
@@ -74,10 +76,11 @@
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "DEFENSE",
-          "Amount": "500"
+          "Track": "Defense",
+          "Price": "Daily",
+          "MaxLevel": 30
         }
       }
     ]

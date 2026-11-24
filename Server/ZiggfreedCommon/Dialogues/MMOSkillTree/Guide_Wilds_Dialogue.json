@@ -80,7 +80,7 @@
         { "LabelKey": "dialogue.guide_wilds.camp_talk.opt.bread",
           "Once": true,
           "Do": [
-            { "Reward": { "Type": "ITEM", "Params": { "Item": "Food_Bread", "Count": "3" } } },
+            { "Grant": [ { "Kind": "Item", "Params": { "Item": "Food_Bread", "Count": "3" } } ] },
             { "Close": true }
           ] },
         { "LabelKey": "dialogue.guide_wilds.camp_talk.opt.lore", "Goto": "lore_wilds" }

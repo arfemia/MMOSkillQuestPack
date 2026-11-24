@@ -23,7 +23,12 @@
     "  amount       how many",
     "  gift/gift_item/gift_count   an item handed over on completion; a contract that gives no",
     "               item leaves gift empty, and an empty Kind pays nothing out at all",
-    "  xp1_*/xp2_*  up to two skill XP payouts, the second left empty when only one is wanted"
+    "  xp1_*/xp2_*  up to two skill XP payouts: the skill's track id (Swords) and the row of the XP",
+    "               price table each pays (Quest is 15 minutes of play); xp2 is the second payout's",
+    "               Kind, Track, or empty with the rest of xp2_* when only one is wanted",
+    "  xp_level     the level both payouts are priced at, the same for everyone: the level the",
+    "               contract is made for, never above its own gate. Retune the minutes for every",
+    "               reward at once on the XP Prices screen of /zigadmin."
   ],
   "Base": "zone_slay_base",
   "IdPattern": "{quest}",
@@ -43,11 +48,12 @@
           "gift": "Item",
           "gift_item": "Weapon_Longsword_Iron",
           "gift_count": "1",
-          "xp1_skill": "SWORDS",
-          "xp1_amount": "800",
+          "xp1_track": "Swords",
+          "xp1_price": "Quest",
           "xp2": "",
-          "xp2_skill": "",
-          "xp2_amount": "0"
+          "xp2_track": "",
+          "xp2_price": "",
+          "xp_level": 5
         },
         {
           "quest": "wilds_graveyard_watch",
@@ -61,11 +67,12 @@
           "gift": "",
           "gift_item": "",
           "gift_count": "0",
-          "xp1_skill": "ARCHERY",
-          "xp1_amount": "700",
-          "xp2": "Mmo_Xp",
-          "xp2_skill": "DEFENSE",
-          "xp2_amount": "700"
+          "xp1_track": "Archery",
+          "xp1_price": "Quest",
+          "xp2": "Track",
+          "xp2_track": "Defense",
+          "xp2_price": "Quest",
+          "xp_level": 10
         },
         {
           "quest": "sands_hive_incursion",
@@ -79,11 +86,12 @@
           "gift": "Item",
           "gift_item": "Potion_Health",
           "gift_count": "3",
-          "xp1_skill": "SWORDS",
-          "xp1_amount": "2500",
+          "xp1_track": "Swords",
+          "xp1_price": "Quest",
           "xp2": "",
-          "xp2_skill": "",
-          "xp2_amount": "0"
+          "xp2_track": "",
+          "xp2_price": "",
+          "xp_level": 25
         }
       ]
     }
@@ -127,17 +135,19 @@
           }
         },
         {
-          "Kind": "Mmo_Xp",
+          "Kind": "Track",
           "Params": {
-            "Skill": "{xp1_skill}",
-            "Amount": "{xp1_amount}"
+            "Track": "{xp1_track}",
+            "Price": "{xp1_price}",
+            "Level": "{xp_level}"
           }
         },
         {
           "Kind": "{xp2}",
           "Params": {
-            "Skill": "{xp2_skill}",
-            "Amount": "{xp2_amount}"
+            "Track": "{xp2_track}",
+            "Price": "{xp2_price}",
+            "Level": "{xp_level}"
           }
         }
       ]

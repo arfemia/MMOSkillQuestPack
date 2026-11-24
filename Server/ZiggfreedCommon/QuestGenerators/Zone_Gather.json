@@ -20,7 +20,14 @@
     "  gate_min     the floor itself; a contract with no requirement binds 0, which everyone meets",
     "  target/amount/match         the bulk harvest step; CONTAINS counts a whole family of blocks,",
     "               EXACT counts one block id only",
-    "  extra*       the second step: its id, what it harvests, how many, and how it is matched"
+    "  extra*       the second step: its id, what it harvests, how many, and how it is matched",
+    "  gift/gift_item/gift_count   an item handed over on completion; a contract that gives no",
+    "               item leaves gift empty, and an empty Kind pays nothing out at all",
+    "  xp_track     the skill the contract's experience goes to, by its track id (Mining)",
+    "  xp_price     the row of the XP price table it pays (Quest is 15 minutes of play), and",
+    "  xp_level     the level those minutes are priced at, the same for everyone: the level the",
+    "               contract is made for, never above its own gate. Retune the minutes for every",
+    "               reward at once on the XP Prices screen of /zigadmin."
   ],
   "Base": "zone_gather_base",
   "IdPattern": "{quest}",
@@ -45,8 +52,9 @@
           "gift": "Item",
           "gift_item": "Tool_Pickaxe_Iron",
           "gift_count": "1",
-          "xp_skill": "MINING",
-          "xp_amount": "600"
+          "xp_track": "Mining",
+          "xp_price": "Quest",
+          "xp_level": 5
         },
         {
           "quest": "sands_quarry_of_kings",
@@ -65,8 +73,9 @@
           "gift": "",
           "gift_item": "",
           "gift_count": "0",
-          "xp_skill": "MINING",
-          "xp_amount": "2000"
+          "xp_track": "Mining",
+          "xp_price": "Quest",
+          "xp_level": 15
         },
         {
           "quest": "sands_hardwood_of_the_dunes",
@@ -85,8 +94,9 @@
           "gift": "",
           "gift_item": "",
           "gift_count": "0",
-          "xp_skill": "WOODCUTTING",
-          "xp_amount": "2000"
+          "xp_track": "Woodcutting",
+          "xp_price": "Quest",
+          "xp_level": 15
         }
       ]
     }
@@ -137,10 +147,11 @@
           }
         },
         {
-          "Kind": "Mmo_Xp",
+          "Kind": "Track",
           "Params": {
-            "Skill": "{xp_skill}",
-            "Amount": "{xp_amount}"
+            "Track": "{xp_track}",
+            "Price": "{xp_price}",
+            "Level": "{xp_level}"
           }
         }
       ]

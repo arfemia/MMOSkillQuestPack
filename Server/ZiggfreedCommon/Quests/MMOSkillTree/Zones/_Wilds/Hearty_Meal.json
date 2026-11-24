@@ -53,10 +53,11 @@
   "Rewards": {
     "Claim": [
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "DEFENSE",
-          "Amount": "500"
+          "Track": "Defense",
+          "Price": "Quest",
+          "Level": 5
         }
       }
     ]

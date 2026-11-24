@@ -60,17 +60,19 @@
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "DEFENSE",
-          "Amount": "1500"
+          "Track": "Defense",
+          "Price": "Quest_Finale",
+          "Level": 15
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "SWORDS",
-          "Amount": "1500"
+          "Track": "Swords",
+          "Price": "Quest_Finale",
+          "Level": 15
         }
       }
     ]

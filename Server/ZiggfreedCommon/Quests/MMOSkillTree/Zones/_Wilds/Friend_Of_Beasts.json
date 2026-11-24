@@ -47,10 +47,11 @@
   "Rewards": {
     "Claim": [
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "TAMING",
-          "Amount": "800"
+          "Track": "Taming",
+          "Price": "Quest",
+          "Level": 5
         }
       }
     ]

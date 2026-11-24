@@ -57,10 +57,11 @@
   "Rewards": {
     "Claim": [
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track_Lamp",
         "Params": {
-          "Skill": "ALL",
-          "Amount": "3000"
+          "Price": "Quest_Finale",
+          "MaxLevel": 35,
+          "Picks": 3
         }
       },
       {

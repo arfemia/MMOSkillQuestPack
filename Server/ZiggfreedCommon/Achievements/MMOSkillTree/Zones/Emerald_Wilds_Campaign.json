@@ -31,10 +31,11 @@
   "Rewards": {
     "Claim": [
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track_Lamp",
         "Params": {
-          "Skill": "ALL",
-          "Amount": "2500"
+          "Price": "Achievement_Large",
+          "MaxLevel": 15,
+          "Picks": 3
         }
       }
     ]

@@ -75,17 +75,19 @@
   "Rewards": {
     "Claim": [
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track_Lamp",
         "Params": {
-          "Skill": "MAGIC",
-          "Amount": "3000"
+          "Price": "Quest",
+          "MaxLevel": 30,
+          "Category": "Magic"
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "DEFENSE",
-          "Amount": "3000"
+          "Track": "Defense",
+          "Price": "Quest",
+          "Level": 30
         }
       }
     ]

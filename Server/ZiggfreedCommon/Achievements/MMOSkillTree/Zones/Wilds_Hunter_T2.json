@@ -48,10 +48,11 @@
   "Rewards": {
     "Claim": [
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "SWORDS",
-          "Amount": "2500"
+          "Track": "Swords",
+          "Price": "Achievement",
+          "Level": 15
         }
       }
     ]

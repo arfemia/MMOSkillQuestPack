@@ -13,7 +13,9 @@
     "",
     "The lootable reward rolls this pack's own dedicated daily table (Mmo_Kweebec_Daily_Hardcore), so",
     "retuning that table retunes this payout without touching the minigame's own chase rewards; the",
-    "flat Defense experience beside it is authored here."
+    "Defense experience beside it is authored here: the Daily row of the XP price table (10 minutes",
+    "of play) at the player's own Defense level, with no MaxLevel, so the hardest preset keeps",
+    "paying more as the player climbs. Retune the minutes on the XP Prices screen of /zigadmin."
   ],
   "Text": {
     "TitleKey": "quest.wilds_hardcore_vigil.title",
@@ -74,10 +76,10 @@
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "DEFENSE",
-          "Amount": "1500"
+          "Track": "Defense",
+          "Price": "Daily"
         }
       }
     ]

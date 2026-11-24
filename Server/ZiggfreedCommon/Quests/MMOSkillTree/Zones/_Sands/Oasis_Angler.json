@@ -52,10 +52,11 @@
   "Rewards": {
     "Claim": [
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "FISHING",
-          "Amount": "2000"
+          "Track": "Fishing",
+          "Price": "Quest",
+          "Level": 15
         }
       }
     ]
