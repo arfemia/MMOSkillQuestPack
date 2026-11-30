@@ -14,7 +14,8 @@
   "Enabled": false,
   "Text": {
     "TitleKey": "achievement.howling_sands_campaign.title",
-    "FlavorKey": "achievement.howling_sands_campaign.desc"
+    "FlavorKey": "achievement.howling_sands_campaign.desc_where",
+    "TextArgs": { "Flavor": [ "@zone:Howling_Sands" ] }
   },
   "Listing": {
     "Category": "quests",

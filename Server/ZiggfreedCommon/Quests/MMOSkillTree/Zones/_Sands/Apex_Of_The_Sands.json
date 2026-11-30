@@ -15,7 +15,8 @@
   "Enabled": false,
   "Text": {
     "TitleKey": "quest.sands_apex_of_the_sands.title",
-    "FlavorKey": "quest.sands_apex_of_the_sands.flavor"
+    "FlavorKey": "quest.sands_apex_of_the_sands.flavor_where",
+    "TextArgs": { "Flavor": [ "@zone:Howling_Sands" ] }
   },
   "Listing": {
     "Icon": "Ingredient_Hide_Scaled",

@@ -64,7 +64,6 @@ quest.sands_hive_incursion.flavor = Les ruches Scarak s'éveillent. Ashkar veut 
 quest.sands_bones_of_the_old_kingdom.title = Ossements de l'ancien royaume
 quest.sands_bones_of_the_old_kingdom.flavor = Des soldats blanchis par le sable patrouillent encore dans les ruines. Apportez à Ashkar l'essence qu'ils gardent.
 quest.sands_apex_of_the_sands.title = Le prédateur suprême des sables
-quest.sands_apex_of_the_sands.flavor = Smilodon, crocodile, hyène. Prouvez qu'aucun chasseur des Howling Sands n'est plus féroce que vous.
 quest.sands_brood_below.title = La Couvée d'en bas
 quest.sands_brood_below.flavor = Chaque pillard que vous avez abattu est sorti d'une seule et même ruche, et une ruche a une reine. Elle dort sous l'ancien royaume, dit Ashkar, et elle a fini de dormir.
 
@@ -130,19 +129,15 @@ boss.sands_brood_queen.wiped = La Reine de la couvée garde sa ruche.
 
 # ---- Pack achievements ----
 achievement.emerald_wilds_campaign.title = Gardien des Wilds
-achievement.emerald_wilds_campaign.desc = Terminez la campagne des Emerald Wilds.
 achievement.howling_sands_campaign.title = Couronne des dunes
-achievement.howling_sands_campaign.desc = Terminez la campagne des Howling Sands.
 achievement.orbis_campaigner.title = Champion d'Orbis
 achievement.orbis_campaigner.desc = Terminez toutes les campagnes de zone.
 achievement.well_met.title = Heureuse rencontre
 achievement.well_met.desc = Présentez-vous à tous les donneurs de quêtes d'Orbis.
 achievement.wilds_hunter_t1.title = Traqueur des Wilds
 achievement.wilds_hunter_t2.title = Prédateur des Wilds
-achievement.wilds_hunter.desc = Vainquez {0} créatures dans les Emerald Wilds.
 achievement.sands_hunter_t1.title = Traqueur des dunes
 achievement.sands_hunter_t2.title = Prédateur des dunes
-achievement.sands_hunter.desc = Vainquez {0} créatures dans les Howling Sands.
 
 # Achievement announcements
 achievement.announce.orbis_campaigner.title = Héros d'Orbis!

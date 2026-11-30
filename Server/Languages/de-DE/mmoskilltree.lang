@@ -64,7 +64,6 @@ quest.sands_hive_incursion.flavor = Die Scarak-Baue erwachen. Ashkar will ihre R
 quest.sands_bones_of_the_old_kingdom.title = Knochen des alten Königreichs
 quest.sands_bones_of_the_old_kingdom.flavor = Sandgebleichte Soldaten patrouillieren noch immer die Ruinen. Bring Ashkar die Essenz, die sie bewachen.
 quest.sands_apex_of_the_sands.title = Spitze der Sande
-quest.sands_apex_of_the_sands.flavor = Säbelzahn, Krokodil, Hyäne. Beweise, dass es in den Howling Sands keinen wilderen Jäger gibt als dich.
 quest.sands_brood_below.title = Die Brut in der Tiefe
 quest.sands_brood_below.flavor = Jeder Räuber, den du erlegt hast, ist aus ein und demselben Bau gekrochen, und ein Bau hat eine Königin. Sie schläft unter dem alten Königreich, sagt Ashkar, und mit dem Schlafen ist sie fertig.
 
@@ -130,19 +129,15 @@ boss.sands_brood_queen.wiped = Die Brutkönigin behält ihren Bau.
 
 # ---- Pack achievements ----
 achievement.emerald_wilds_campaign.title = Wächter der Wildnis
-achievement.emerald_wilds_campaign.desc = Schliesse den Feldzug der Emerald Wilds ab.
 achievement.howling_sands_campaign.title = Krone der Dünen
-achievement.howling_sands_campaign.desc = Schliesse den Feldzug der Howling Sands ab.
 achievement.orbis_campaigner.title = Feldzügler von Orbis
 achievement.orbis_campaigner.desc = Schliesse jeden Zonen-Feldzug ab.
 achievement.well_met.title = Gut getroffen
 achievement.well_met.desc = Stell dich jedem Questgeber auf Orbis vor.
 achievement.wilds_hunter_t1.title = Pirschjäger der Wildnis
 achievement.wilds_hunter_t2.title = Spitze der Wildnis
-achievement.wilds_hunter.desc = Besiege {0} Kreaturen in den Emerald Wilds.
 achievement.sands_hunter_t1.title = Dünen-Pirschjäger
 achievement.sands_hunter_t2.title = Spitze der Dünen
-achievement.sands_hunter.desc = Besiege {0} Kreaturen in den Howling Sands.
 
 # ---- Achievement announcements ----
 achievement.announce.orbis_campaigner.title = Feldzügler von Orbis!

@@ -64,7 +64,6 @@ quest.sands_hive_incursion.flavor = Gli alveari degli Scarak si stanno risveglia
 quest.sands_bones_of_the_old_kingdom.title = Ossa dell'Antico Regno
 quest.sands_bones_of_the_old_kingdom.flavor = Soldati sbiancati dalla sabbia pattugliano ancora le rovine. Porta ad Ashkar l'essenza che custodiscono.
 quest.sands_apex_of_the_sands.title = Apice delle Sabbie
-quest.sands_apex_of_the_sands.flavor = Tigre dai denti a sciabola, coccodrillo, iena. Dimostra che non c'è cacciatore più feroce di te nelle Howling Sands.
 quest.sands_brood_below.title = La Covata di sotto
 quest.sands_brood_below.flavor = Ogni razziatore che hai abbattuto è strisciato fuori da un unico alveare, e un alveare ha una regina. Dorme sotto l'antico regno, dice Ashkar, e ha finito di dormire.
 
@@ -130,19 +129,15 @@ boss.sands_brood_queen.wiped = La Regina della covata si tiene il suo alveare.
 
 # ---- Pack achievements ----
 achievement.emerald_wilds_campaign.title = Guardiano delle Terre Selvagge
-achievement.emerald_wilds_campaign.desc = Completa la campagna delle Emerald Wilds.
 achievement.howling_sands_campaign.title = Corona delle Dune
-achievement.howling_sands_campaign.desc = Completa la campagna delle Howling Sands.
 achievement.orbis_campaigner.title = Combattente di Orbis
 achievement.orbis_campaigner.desc = Completa ogni campagna di zona.
 achievement.well_met.title = Felice Incontro
 achievement.well_met.desc = Presentati a ogni assegnatore di missioni su Orbis.
 achievement.wilds_hunter_t1.title = Predatore delle Terre Selvagge
 achievement.wilds_hunter_t2.title = Apice delle Terre Selvagge
-achievement.wilds_hunter.desc = Sconfiggi {0} creature nelle Emerald Wilds.
 achievement.sands_hunter_t1.title = Predatore delle Dune
 achievement.sands_hunter_t2.title = Apice delle Dune
-achievement.sands_hunter.desc = Sconfiggi {0} creature nelle Howling Sands.
 
 # Achievement announcement toasts for zone quests pack
 achievement.announce.orbis_campaigner.title = Combattente di Orbis!

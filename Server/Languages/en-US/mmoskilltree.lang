@@ -63,7 +63,7 @@ quest.sands_hive_incursion.flavor = The Scarak hives are waking. Ashkar wants th
 quest.sands_bones_of_the_old_kingdom.title = Bones of the Old Kingdom
 quest.sands_bones_of_the_old_kingdom.flavor = Sand-bleached soldiers still patrol the ruins. Bring Ashkar the essence they guard.
 quest.sands_apex_of_the_sands.title = Apex of the Sands
-quest.sands_apex_of_the_sands.flavor = Sabertooth, crocodile, hyena. Prove there is no fiercer hunter in the Howling Sands than you.
+quest.sands_apex_of_the_sands.flavor_where = Sabertooth, crocodile, hyena. Prove there is no fiercer hunter in the {0} than you.
 quest.sands_brood_below.title = The Brood Below
 quest.sands_brood_below.flavor = Every raider you culled crawled up from one hive, and a hive has a queen. She sleeps under the old kingdom, Ashkar says, and she is done sleeping.
 
@@ -129,9 +129,9 @@ boss.sands_brood_queen.wiped = The Brood Queen keeps her hive.
 
 # ---- Pack achievements ----
 achievement.emerald_wilds_campaign.title = Warden of the Wilds
-achievement.emerald_wilds_campaign.desc = Complete the Emerald Wilds campaign.
+achievement.emerald_wilds_campaign.desc_where = Complete the {0} campaign.
 achievement.howling_sands_campaign.title = Crown of the Dunes
-achievement.howling_sands_campaign.desc = Complete the Howling Sands campaign.
+achievement.howling_sands_campaign.desc_where = Complete the {0} campaign.
 achievement.orbis_campaigner.title = Campaigner of Orbis
 achievement.orbis_campaigner.desc = Complete every zone campaign.
 achievement.announce.orbis_campaigner.title = Campaigner of Orbis!
@@ -140,10 +140,10 @@ achievement.well_met.title = Well Met
 achievement.well_met.desc = Introduce yourself to every quest giver on Orbis.
 achievement.wilds_hunter_t1.title = Wilds Stalker
 achievement.wilds_hunter_t2.title = Wilds Apex
-achievement.wilds_hunter.desc = Defeat {0} creatures in the Emerald Wilds.
+achievement.wilds_hunter.desc_where = Defeat {0} creatures in the {1}.
 achievement.sands_hunter_t1.title = Dune Stalker
 achievement.sands_hunter_t2.title = Dune Apex
-achievement.sands_hunter.desc = Defeat {0} creatures in the Howling Sands.
+achievement.sands_hunter.desc_where = Defeat {0} creatures in the {1}.
 
 # ---- Night Owl ladder ----
 achievement.night_owl_t1.title = Night Owl

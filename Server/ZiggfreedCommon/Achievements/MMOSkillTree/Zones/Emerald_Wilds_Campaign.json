@@ -10,7 +10,8 @@
   ],
   "Text": {
     "TitleKey": "achievement.emerald_wilds_campaign.title",
-    "FlavorKey": "achievement.emerald_wilds_campaign.desc"
+    "FlavorKey": "achievement.emerald_wilds_campaign.desc_where",
+    "TextArgs": { "Flavor": [ "@zone:Emerald_Wilds" ] }
   },
   "Listing": {
     "Category": "quests",

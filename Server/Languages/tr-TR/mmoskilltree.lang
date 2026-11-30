@@ -64,7 +64,6 @@ quest.sands_hive_incursion.flavor = Scarak kovanları uyanıyor. Ashkar, sürü 
 quest.sands_bones_of_the_old_kingdom.title = Eski Krallığın Kemikleri
 quest.sands_bones_of_the_old_kingdom.flavor = Kumdan ağarmış askerler hâlâ harabelerde devriye geziyor. Koruduğu özü Ashkar'a getir.
 quest.sands_apex_of_the_sands.title = Kumların Zirvesi
-quest.sands_apex_of_the_sands.flavor = Kılıç dişli, timsah, sırtlan. Howling Sands'te senden daha vahşi bir avcı olmadığını kanıtla.
 quest.sands_brood_below.title = Aşağıdaki Kuluçka
 quest.sands_brood_below.flavor = Kırdığın her akıncı aynı kovandan sürünerek çıktı ve her kovanın bir kraliçesi vardır. Ashkar'a göre eski krallığın altında uyuyor, ve uykusu bitti.
 
@@ -130,19 +129,15 @@ boss.sands_brood_queen.wiped = Kuluçka Kraliçesi kovanını koruyor.
 
 # ---- Pack achievements ----
 achievement.emerald_wilds_campaign.title = Yabanların Muhafızı
-achievement.emerald_wilds_campaign.desc = Emerald Wilds seferini tamamla.
 achievement.howling_sands_campaign.title = Kumulların Tacı
-achievement.howling_sands_campaign.desc = Howling Sands seferini tamamla.
 achievement.orbis_campaigner.title = Orbis Seferberi
 achievement.orbis_campaigner.desc = Her bölge seferini tamamla.
 achievement.well_met.title = İyi Karşılaşma
 achievement.well_met.desc = Orbis'teki her görev verene kendini tanıt.
 achievement.wilds_hunter_t1.title = Yaban Avcısı
 achievement.wilds_hunter_t2.title = Yaban Zirvesi
-achievement.wilds_hunter.desc = Emerald Wilds'te {0} yaratık alt et.
 achievement.sands_hunter_t1.title = Kumul Avcısı
 achievement.sands_hunter_t2.title = Kumul Zirvesi
-achievement.sands_hunter.desc = Howling Sands'te {0} yaratık alt et.
 
 # ---- Başarı Duyuruları (sohbet bildirimleri) ----
 achievement.announce.orbis_campaigner.title = Orbis Seferberi!

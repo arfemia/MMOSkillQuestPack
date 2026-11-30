@@ -64,7 +64,6 @@ quest.sands_hive_incursion.flavor = Las colmenas scarak están despertando. Ashk
 quest.sands_bones_of_the_old_kingdom.title = Huesos del Viejo Reino
 quest.sands_bones_of_the_old_kingdom.flavor = Soldados blanqueados por la arena aún patrullan las ruinas. Lleva a Ashkar la esencia que custodian.
 quest.sands_apex_of_the_sands.title = Cúspide de las Arenas
-quest.sands_apex_of_the_sands.flavor = Dientes de sable, cocodrilos, hienas. Demuestra que no hay cazador más fiero que tú en las Howling Sands.
 quest.sands_brood_below.title = La Nidada de Abajo
 quest.sands_brood_below.flavor = Cada saqueador que abatiste salió arrastrándose de una misma colmena, y toda colmena tiene reina. Duerme bajo el viejo reino, dice Ashkar, y ya ha terminado de dormir.
 
@@ -130,19 +129,15 @@ boss.sands_brood_queen.wiped = La Reina de la Nidada conserva su colmena.
 
 # ---- Pack achievements ----
 achievement.emerald_wilds_campaign.title = Guardián de las Tierras
-achievement.emerald_wilds_campaign.desc = Completa la campaña de las Emerald Wilds.
 achievement.howling_sands_campaign.title = Corona de las Dunas
-achievement.howling_sands_campaign.desc = Completa la campaña de las Howling Sands.
 achievement.orbis_campaigner.title = Veterano de Orbis
 achievement.orbis_campaigner.desc = Completa todas las campañas de zona.
 achievement.well_met.title = Encantado de Conocerte
 achievement.well_met.desc = Preséntate a todos los dadores de misiones de Orbis.
 achievement.wilds_hunter_t1.title = Acechador de las Tierras
 achievement.wilds_hunter_t2.title = Cúspide de las Tierras
-achievement.wilds_hunter.desc = Derrota a {0} criaturas en las Emerald Wilds.
 achievement.sands_hunter_t1.title = Acechador de las Dunas
 achievement.sands_hunter_t2.title = Cúspide de las Dunas
-achievement.sands_hunter.desc = Derrota a {0} criaturas en las Howling Sands.
 achievement.announce.orbis_campaigner.title = ¡Campeón de Orbis!
 achievement.announce.orbis_campaigner.body = {0} completó todas las campañas de zona
 
