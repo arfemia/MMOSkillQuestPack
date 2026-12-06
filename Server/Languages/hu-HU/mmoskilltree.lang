@@ -64,6 +64,7 @@ quest.sands_hive_incursion.flavor = A Scarak kaptárak ébredeznek. Ashkar le ak
 quest.sands_bones_of_the_old_kingdom.title = A régi királyság csontjai
 quest.sands_bones_of_the_old_kingdom.flavor = Homokfehérre fakult katonák még mindig járőröznek a romok között. Vidd el Ashkarnak az eszenciát, amit őriznek.
 quest.sands_apex_of_the_sands.title = A homok csúcsragadozója
+quest.sands_apex_of_the_sands.flavor_where = Kardfogú tigris, krokodil, hiéna. Bizonyítsd be, hogy nincs nálad vadabb vadász itt: {0}.
 quest.sands_brood_below.title = A mélység fészekalja
 quest.sands_brood_below.flavor = Minden portyázó, amit levágtál, ugyanabból a kaptárból mászott elő, és a kaptárnak királynője van. A régi királyság alatt alszik, mondja Ashkar, és az alvást befejezte.
 
@@ -129,7 +130,9 @@ boss.sands_brood_queen.wiped = A Fészekkirálynő megtartja a kaptárát.
 
 # ---- Pack achievements ----
 achievement.emerald_wilds_campaign.title = A Vadon őrzője
+achievement.emerald_wilds_campaign.desc_where = Teljesítsd a hadjáratot: {0}.
 achievement.howling_sands_campaign.title = A dűnék koronája
+achievement.howling_sands_campaign.desc_where = Teljesítsd a hadjáratot: {0}.
 achievement.orbis_campaigner.title = Orbis hadjárója
 achievement.orbis_campaigner.desc = Teljesítsd az összes zóna hadjáratát.
 achievement.announce.orbis_campaigner.title = Orbis hadjárója!
@@ -138,8 +141,10 @@ achievement.well_met.title = Örvendek
 achievement.well_met.desc = Mutatkozz be Orbis minden küldetésadójának.
 achievement.wilds_hunter_t1.title = A Vadon cserkésze
 achievement.wilds_hunter_t2.title = A Vadon csúcsragadozója
+achievement.wilds_hunter.desc_where = Győzz le {0} lényt itt: {1}.
 achievement.sands_hunter_t1.title = A dűnék cserkésze
 achievement.sands_hunter_t2.title = A dűnék csúcsragadozója
+achievement.sands_hunter.desc_where = Győzz le {0} lényt itt: {1}.
 
 # ---- Éjjeli bagoly létra ----
 achievement.night_owl_t1.title = Éjjeli bagoly

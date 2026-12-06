@@ -64,6 +64,7 @@ quest.sands_hive_incursion.flavor = Ульи скараков пробуждаю
 quest.sands_bones_of_the_old_kingdom.title = Кости древнего королевства
 quest.sands_bones_of_the_old_kingdom.flavor = Выбеленные песком солдаты всё ещё патрулируют руины. Принесите Ashkar эссенцию, которую они стерегут.
 quest.sands_apex_of_the_sands.title = Вершина песков
+quest.sands_apex_of_the_sands.flavor_where = Саблезуб, крокодил, гиена. Докажи, что в {0} нет охотника свирепее тебя.
 quest.sands_brood_below.title = Выводок внизу
 quest.sands_brood_below.flavor = Каждый налётчик, которого вы извели, выполз из одного и того же улья, а у улья есть матка. Она спит под древним королевством, говорит Ashkar, и спать она закончила.
 
@@ -129,15 +130,19 @@ boss.sands_brood_queen.wiped = Матка выводка сохранила св
 
 # ---- Pack achievements ----
 achievement.emerald_wilds_campaign.title = Страж диких земель
+achievement.emerald_wilds_campaign.desc_where = Пройдите кампанию: {0}.
 achievement.howling_sands_campaign.title = Венец дюн
+achievement.howling_sands_campaign.desc_where = Пройдите кампанию: {0}.
 achievement.orbis_campaigner.title = Покоритель Orbis
 achievement.orbis_campaigner.desc = Завершите кампанию каждой зоны.
 achievement.well_met.title = Рад знакомству
 achievement.well_met.desc = Представьтесь каждому давателю заданий на Orbis.
 achievement.wilds_hunter_t1.title = Преследователь диких земель
 achievement.wilds_hunter_t2.title = Вершина диких земель
+achievement.wilds_hunter.desc_where = Победите существ: {0} в {1}.
 achievement.sands_hunter_t1.title = Преследователь дюн
 achievement.sands_hunter_t2.title = Вершина дюн
+achievement.sands_hunter.desc_where = Победите существ: {0} в {1}.
 
 # Achievement announcement toasts (orbis_campaigner)
 achievement.announce.orbis_campaigner.title = Покоритель Orbis!

@@ -64,6 +64,7 @@ quest.sands_hive_incursion.flavor = As colmeias dos Scarak estão despertando. A
 quest.sands_bones_of_the_old_kingdom.title = Ossos do Antigo Reino
 quest.sands_bones_of_the_old_kingdom.flavor = Soldados branqueados pela areia ainda patrulham as ruínas. Traga a Ashkar a essência que eles guardam.
 quest.sands_apex_of_the_sands.title = Ápice das Areias
+quest.sands_apex_of_the_sands.flavor_where = Dentes-de-sabre, crocodilo, hiena. Prove que não há caçador mais feroz em {0} do que você.
 quest.sands_brood_below.title = A Ninhada de Baixo
 quest.sands_brood_below.flavor = Cada saqueador que você abateu rastejou para fora de uma mesma colmeia, e colmeia tem rainha. Ela dorme sob o velho reino, diz Ashkar, e já terminou de dormir.
 
@@ -129,15 +130,19 @@ boss.sands_brood_queen.wiped = A Rainha da Ninhada fica com sua colmeia.
 
 # ---- Pack achievements ----
 achievement.emerald_wilds_campaign.title = Guardião das Matas
+achievement.emerald_wilds_campaign.desc_where = Complete a campanha de {0}.
 achievement.howling_sands_campaign.title = Coroa das Dunas
+achievement.howling_sands_campaign.desc_where = Complete a campanha de {0}.
 achievement.orbis_campaigner.title = Combatente de Orbis
 achievement.orbis_campaigner.desc = Conclua todas as campanhas de zona.
 achievement.well_met.title = Muito Prazer
 achievement.well_met.desc = Apresente-se a todos os doadores de missões de Orbis.
 achievement.wilds_hunter_t1.title = Espreitador das Matas
 achievement.wilds_hunter_t2.title = Ápice das Matas
+achievement.wilds_hunter.desc_where = Derrote {0} criaturas em {1}.
 achievement.sands_hunter_t1.title = Espreitador das Dunas
 achievement.sands_hunter_t2.title = Ápice das Dunas
+achievement.sands_hunter.desc_where = Derrote {0} criaturas em {1}.
 
 # ---- Achievement announcements ----
 achievement.announce.orbis_campaigner.title = Combatente de Orbis!
